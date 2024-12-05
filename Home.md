@@ -1,3 +1,7 @@
 - [首页](Home)
 - [插件 - 代码救星](CodeSaver)
+- [插件 - 标点修复器](PunctuationFixer)
+- [插件 - 语言过滤器](LanguageFilter)
+- [插件 - 文本规范器](TextNormalizer)
 - [插件 - MTool 优化器](MToolOptimizer)
+- [插件 - 指令词典检查器](GlossaryChecker)
