@@ -1,7 +1,7 @@
 ## 获取接口
 - 打开 [DeepSeek 开放平台](https://platform.deepseek.com)，注册账号，完成认证并充值；
 - 打开 [API Keys 页面](https://platform.deepseek.com/api_keys)，生成一个 `Key` 并复制保存，`Key` 的名字可以随便写；
-- 目前 DeepSeek 对白嫖号十分严格，很容易封号，使用前，请先充值至少一块钱；
+- 目前 DeepSeek 对白嫖号十分严格，很容易封号，使用前，`务必充值至少一块钱`；
 
 ## 设置应用
 - 确保安装了 `最新版本（版本号 >= 5.2）` 的 [AiNiee](https://github.com/NEKOparapa/AiNiee) 应用
