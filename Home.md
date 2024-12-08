@@ -1,5 +1,6 @@
 - [首页](Home)
 - [快速开始 - DeepSeek](QuickStartDeepSeek)
+- [快速开始 - SakuraLLM](QuickStartSakuraLLM)
 - [插件说明 - 代码救星](CodeSaver)
 - [插件说明 - 标点修复器](PunctuationFixer)
 - [插件说明 - 语言过滤器](LanguageFilter)
