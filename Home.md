@@ -5,6 +5,5 @@
 - [插件说明 - 文本规范器](TextNormalizer)
 - [插件说明 - MTool 优化器](MToolOptimizer)
 - [插件说明 - 指令词典检查器](GlossaryChecker)
-- [文本提取工具 - MTool](QuickStartMTool)
 - [接口设置说明 - DeepSeek](QuickStartDeepSeek)
 - [接口设置说明 - SakuraLLM](QuickStartSakuraLLM)
