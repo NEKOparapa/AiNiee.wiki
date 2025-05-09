@@ -1,5 +1,5 @@
 # 术语表 (Glossary) 介绍
-><img src="https://raw.githubusercontent.com/NEKOparapa/AiNiee-chatgpt/main/Example%20image/表格介绍/术语表.png" width="80%"> <br>
+><img src="https://raw.githubusercontent.com/NEKOparapa/AiNiee-chatgpt/main/Example%20image/表格介绍/术语表.png" width="90%"> <br>
 
 ## 功能目的
 
