@@ -58,6 +58,8 @@
     *   **插入行**：将在选择的行下面，插入空行。
     *   **删除行**：删除选择的行，可选多行。
 
+*   **自动排序**：点击表格的表头，可将按照该列内容，进行升序或者降序排列全部内容
+
 ## 进阶技巧
 
 1.  **提高t++提取的rpg和gal的ai翻译质量技巧**：[视频链接]( https://www.bilibili.com/video/BV1j1VyzqERD/?share_source=copy_web&vd_source=b0eede35fc5eaa5c382509c6040d6501)
