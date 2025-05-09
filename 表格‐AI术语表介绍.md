@@ -13,16 +13,19 @@
 ## 功能说明
 
 ### 1. 启用/禁用术语表
+><img src="https://raw.githubusercontent.com/NEKOparapa/AiNiee-chatgpt/main/Example%20image/表格介绍/术语表总开关.png" width="90%"> <br>
 *   **全局开关**：位于页面右上角，有一个总开关按钮。
 
 
 ### 2. 搜索与筛选框
+><img src="https://raw.githubusercontent.com/NEKOparapa/AiNiee-chatgpt/main/Example%20image/表格介绍/术语表搜索栏.png" width="90%"> <br>
 *   **搜索框**：允许用户输入关键词快速查找术语表中的条目。
 *   **筛选器**：可以选择搜索的范围，比如列表的全部列内容或者某一列。
 *   **导航箭头 (↑ ↓)**：位于筛选器右侧，用来导航到搜索到的条目行中。
 
 ### 3. 术语工具栏
 主工具栏，对表格内容的常用操作：
+><img src="https://raw.githubusercontent.com/NEKOparapa/AiNiee-chatgpt/main/Example%20image/表格介绍/术语表主工具栏.png" width="90%"> <br>
 
 *   **保存**：保存表格全部内容到配置文件中。
 
@@ -35,12 +38,14 @@
 *   **更多选项**：点击进入副工具栏。
 
 副工具栏，术语表的高级拓展功能：
+><img src="https://raw.githubusercontent.com/NEKOparapa/AiNiee-chatgpt/main/Example%20image/表格介绍/术语表副工具栏.png" width="90%"> <br>
 
 *   **角色提取**：支持从t++工程文件，SExtractor导出文件，VNText导出文件，renpy游戏文件，RPGmaker游戏文件中，提取角色，物品，技能名等等术语信息。自动识别文件类型，可直接选择文件夹进行混合提取,帮助快速构建术语表
 
 *   **简单翻译**：根据接口平台设置，将术语表中译文为空的行进行翻译，并自动更新进表格中。
 
 ### 4. 术语表格区
+><img src="https://raw.githubusercontent.com/NEKOparapa/AiNiee-chatgpt/main/Example%20image/表格介绍/术语表编辑区域.png" width="90%"> <br>
 术语表的条目编辑区域。
 
 *   **列定义**：
