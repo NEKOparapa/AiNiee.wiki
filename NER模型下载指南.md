@@ -26,35 +26,44 @@ spaCy 提供了一系列**预训练的语言模型**，包含以下功能：
 ---
 
 ## 三、模型下载地址
-通过 官网 或者 GitHub 下载各种模型：
+您可以从 spaCy 官网或其 GitHub Releases 页面下载所需的模型。
 
-| 模型名称          | 下载地址 (GitHub)                        |
-|-------------------|-----------------------------------------|
-| **英语 (en)**     |                                         |
-| `中等模型`  | [en-core-web-md](https://github.com/explosion/spacy-models/releases/tag/en_core_web_md-3.8.0)            |
-| `大型模型`  | [en-core-web-lg](https://github.com/explosion/spacy-models/releases/tag/en_core_web_lg-3.8.0)            |
-| **中文 (zh)**     |                                         |
-| `中等模型`  | [zh-core-web-md](https://github.com/explosion/spacy-models/releases/tag/zh_core_web_md-3.8.0)           |
-| `大型模型`  | [zh-core-web-lg](https://github.com/explosion/spacy-models/releases/tag/zh_core_web_lg-3.8.0)           |
-| **日语 (ja)**     |                                           |
-| `中等模型`  | [ja-core-news-md ](https://github.com/explosion/spacy-models/releases/tag/ja_core_news_md-3.8.0)         |
-| `大型模型`  | [ja-core-news-lg](https://github.com/explosion/spacy-models/releases/tag/ja_core_news_lg-3.8.0)         |
-| **韩语 (ko)** |                                           |
-| `中等模型`  | [ko_core_news_md](https://github.com/explosion/spacy-models/releases/tag/ko_core_news_md-3.8.0)            |
-| `大型模型`  | [ko_core_news_lg](https://github.com/explosion/spacy-models/releases/tag/ko_core_news_lg-3.8.0)          |
+> **💡 提示**
+> 轻量版 (`sm`) 模型因不含词向量，在任务上效果欠佳，因此主要推荐中等 (`md`) 及以上版本。
 
-> 💡 提示：轻量模型因为名称分类效果不佳，所以不作推荐。
+| 语言 | 模型大小 | 模型名称 | 下载链接 (GitHub) |
+| :--- | :--- | :--- | :--- |
+| **英语 (en)** | 中等模型 | `en_core_web_md` | [下载](https://github.com/explosion/spacy-models/releases/tag/en_core_web_md-3.8.0) |
+| | 大型模型 | `en_core_web_lg` | [下载](https://github.com/explosion/spacy-models/releases/tag/en_core_web_lg-3.8.0) |
+| **中文 (zh)** | 中等模型 | `zh_core_web_md` | [下载](https://github.com/explosion/spacy-models/releases/tag/zh_core_web_md-3.8.0) |
+| | 大型模型 | `zh_core_web_lg` | [下载](https://github.com/explosion/spacy-models/releases/tag/zh_core_web_lg-3.8.0) |
+| **日语 (ja)** | 中等模型 | `ja_core_news_md` | [下载](https://github.com/explosion/spacy-models/releases/tag/ja_core_news_md-3.8.0) |
+| | 大型模型 | `ja_core_news_lg` | [下载](https://github.com/explosion/spacy-models/releases/tag/ja_core_news_lg-3.8.0) |
+| **韩语 (ko)** | 中等模型 | `ko_core_news_md` | [下载](https://github.com/explosion/spacy-models/releases/tag/ko_core_news_md-3.8.0) |
+| | 大型模型 | `ko_core_news_lg` | [下载](https://github.com/explosion/spacy-models/releases/tag/ko_core_news_lg-3.8.0) |
+
 
 ---
 
 ## 四、模型使用方法
-- 1.从模型下载页面，下载模型压缩包，例如 `ja_core_news_lg-3.8.0.tar.gz` 
 
-- 2.解压压缩包后，打开文件夹，找到 `ja_core_news_lg-3.8.0` → `ja_core_news_lg` → `ja_core_news_lg-3.8.0` 文件夹
+1.  **下载模型**
 
-- 3.将 `ja_core_news_lg-3.8.0` 文件夹  复制到 AiNIEE的 `Resource` → `Models` → `ner` 文件夹下面
+    从上方链接下载您需要的模型压缩包，例如 `ja_core_news_lg-3.8.0.tar.gz`。
 
-- 4.重新点击提取术语按钮，即可看到新的模型选项
+2.  **解压并定位**
+
+    解压后，找到最终的模型文件夹。路径通常如下：
+    `解压后的根目录 / ja_core_news_lg / ja_core_news_lg-3.8.0`
+
+3.  **放置模型**
+
+    将第 2 步中找到的 `ja_core_news_lg-3.8.0` 文件夹完整复制到指定目录：
+    `AiNIEE/Resource/Models/ner/`
+
+4.  **刷新并选择**
+
+    重新启动应用或点击“提取术语”按钮，您应该能在模型列表中看到并选择新添加的模型。
 
 
 
