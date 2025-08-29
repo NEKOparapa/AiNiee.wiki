@@ -59,7 +59,7 @@ spaCy 提供了一系列**预训练的语言模型**，包含以下功能：
 3.  **放置模型**
 
     将第 2 步中找到的 `ja_core_news_lg-3.8.0` 文件夹完整复制到指定目录：
-    `AiNiee根目录/Resource/Models/ner/`
+    `AiNiee根目录/Resource/Models/NER/`
 
 4.  **刷新并选择**
 
