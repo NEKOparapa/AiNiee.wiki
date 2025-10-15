@@ -78,4 +78,6 @@ spaCy 提供了一系列**预训练的语言模型**，包含以下功能：
    使用 `spacy validate` 检查模型与当前 spaCy 版本的兼容性。
 
 2. **`trf` 模型依赖**  
-   Transformer 模型需安装 `spacy-transformers` 和 PyTorch/TensorFlow。
+   ~~Transformer 模型需安装 `spacy-transformers` 和 PyTorch/TensorFlow。~~  
+     Transformer 模型需安装 `spacy-curated-transformers `， `transformers `和深度学习框架 `【 PyTorch/TensorFlow 】`  
+     注意模型的加载组件：["parser", "tagger", "lemmatizer", "attribute_ruler"]  
