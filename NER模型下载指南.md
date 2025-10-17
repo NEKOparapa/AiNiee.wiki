@@ -80,7 +80,7 @@ spaCy 提供了一系列**预训练的语言模型**，包含以下功能：
 2. **`trf` 模型依赖**  
    ~~Transformer 模型需安装 `spacy-transformers` 和 PyTorch/TensorFlow。~~  
      目前官方支持n卡[最高12.x]和macOS ARM的GPU加速  
-     Transformer 模型需先安装对应系统硬件的深度学习框架 `PyTorch/TensorFlow` [避免版本问题，n卡低于cuda13]  
+     Transformer 模型需先安装对应系统硬件的深度学习框架 `PyTorch/TensorFlow` [为避免后续依赖问题，n卡低于cuda13]  
      n卡需要官网下载安装cuda toolkit   
      [官网](https://spacy.io/usage)选择GPU安装对应的`spacy版本`和`spacy-curated-transformers`  
      模型的加载组件：["parser", "tagger", "lemmatizer", "attribute_ruler"]  
