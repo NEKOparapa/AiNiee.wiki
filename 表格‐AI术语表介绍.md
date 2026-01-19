@@ -12,7 +12,7 @@
 
 ## 智能匹配 （正则）
 *  默认无视大小写
-*  正则：用于同义词  例子：`Genshin( Impact)?｜原神｜游戏名`，文中出现Genshin还是Genshin Impact都能匹配
+*  正则：用于同义术语  例子：`Genshin( Impact)?｜原神｜游戏名`，文中出现Genshin还是Genshin Impact都能匹配
 
 ## 功能说明
 
