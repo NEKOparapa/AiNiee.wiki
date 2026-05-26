@@ -4,11 +4,10 @@
 
     - 原文文件：使用Mtool打开游戏,并在翻译功能界面,选择导出游戏原文文件,会在游戏根目录生成：ManualTransFile.json
 
-*  ### 第二步：进行项目设置<br>
+*  ### 第二步：导入游戏原文<br>
     >配置示例:<br>
     ><img src="https://raw.githubusercontent.com/NEKOparapa/AiNiee-chatgpt/main/Example%20image/Mtool/翻译设置Mtool.png" width="90%"><br>
 
-    - 接口平台：选择之前设置好的接口名字
     - 输入文件夹：将ManualTransFile.json文件放入一个新的文件夹，并将该文件夹拖入输入框
   
 *  ### 第三步：开始翻译
