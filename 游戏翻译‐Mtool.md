@@ -1,3 +1,5 @@
+> 本页保留游戏工具的导出与回导教程。示例中的 AiNiee 界面来自旧版本，当前读取、翻译与设置入口请参阅 [文本翻译](功能‐文本翻译) 和 [快速开始](快速开始)。
+
 *  ### 第一步：获取待翻译的游戏原文 <br>
     ><img src="https://raw.githubusercontent.com/NEKOparapa/AiNiee-chatgpt/main/Example%20image/Mtool/导出原文1.png" width="90%"> | 
     ><img src="https://raw.githubusercontent.com/NEKOparapa/AiNiee-chatgpt/main/Example%20image/Mtool/导出原文2.png" width="90%"><br>

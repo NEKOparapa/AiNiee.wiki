@@ -1,3 +1,5 @@
+> 本页保留游戏工具的导出与回导教程。示例中的 AiNiee 界面来自旧版本，当前读取、翻译与设置入口请参阅 [文本翻译](功能‐文本翻译) 和 [快速开始](快速开始)。
+
 * 1.🖱️打开`🔴Translator++`,选择“start a new project”,根据你的游戏图标来选择对应的游戏引擎<br>
     ><img src="https://raw.githubusercontent.com/NEKOparapa/AiNiee-chatgpt/main/Example%20image/Tpp_trans/图片1.png" width="90%"> |
     <img src="https://raw.githubusercontent.com/NEKOparapa/AiNiee-chatgpt/main/Example%20image/Tpp_trans/图片2.png" width="90%"><br>
